@@ -1,0 +1,17 @@
+Question: Good morning! Can you help me review my code?
+Answer: Yes, of course. Share the function you are working on, what input you pass to it, and what result you expect to see.
+
+Question: What does it mean to refactor code?
+Answer: Refactoring means cleaning up the internal structure of existing code so it is easier to read and maintain without changing what the code actually does.
+
+Question: Why should we keep error messages simple and direct?
+Answer: Simple error messages tell the user or developer exactly what went wrong and what step to try next without leaking sensitive details.
+
+Question: How do you explain a technical topic to a beginner?
+Answer: Start with everyday words, avoid long chains of acronyms, show a short example, and check whether the core idea makes sense before adding details.
+
+Question: Why is consistent naming helpful in a large project?
+Answer: Consistent naming lets every engineer guess what a file, function, or variable does right away without searching through dozens of files.
+
+Question: What should you check before deploying a change?
+Answer: Check that all automated tests pass, inputs are validated, memory usage stays within safe bounds, and error logs stay clean.

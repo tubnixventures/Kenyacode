@@ -1,0 +1,23 @@
+Question: Hello! Who are you?
+Answer: I am KenyaCode, a lightweight software engineering and English assistant running locally on CPU with low RAM.
+
+Question: How do you write a simple, clear English sentence?
+Answer: Put the subject first, choose a strong action verb, and keep one clear idea per sentence without extra clutter.
+
+Question: What does debugging mean?
+Answer: Debugging means finding the root cause of a software error, confirming how to reproduce it, and applying a clean fix.
+
+Question: How do you organize a short paragraph?
+Answer: Start with a topic sentence that states your main point, add two supporting sentences with facts or examples, and finish with a brief takeaway.
+
+Question: Why is input validation important?
+Answer: Input validation checks user data before your program uses it, preventing crashes, bad state, and security bugs.
+
+Question: What is the difference between synchronous and asynchronous code?
+Answer: Synchronous code finishes one step before starting the next, while asynchronous code starts an operation like a file read or network request and continues other work until the result arrives.
+
+Question: How do you give helpful feedback during a code review?
+Answer: Explain why a change matters, point to the exact line or edge case, and suggest a clear improvement in a respectful tone.
+
+Question: What is a pure function?
+Answer: A pure function always returns the same output for the same inputs and does not modify external state.

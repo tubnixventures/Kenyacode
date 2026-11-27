@@ -1,0 +1,38 @@
+{
+  "name": "kenyacode_small_dev",
+  "model": {
+    "vocab_size": 1024,
+    "embed_dim": 80,
+    "hidden_dim": 128,
+    "recurrent_layers": 1,
+    "memory_slots": 48,
+    "key_dim": 32,
+    "value_dim": 32,
+    "top_k": 4,
+    "memory_mode": "sparse_topk",
+    "retrieval_temperature": 1.0,
+    "tied_embeddings": true,
+    "pad_id": 0,
+    "bos_id": 1,
+    "eos_id": 2
+  },
+  "training": {
+    "batch_size": 4,
+    "seq_len": 64,
+    "grad_accum_steps": 2,
+    "max_steps": 240,
+    "warmup_steps": 20,
+    "eval_interval": 20,
+    "checkpoint_interval": 40,
+    "learning_rate": 0.004,
+    "min_learning_rate": 0.0002,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epsilon": 1e-8,
+    "weight_decay": 0.01,
+    "grad_clip_norm": 1.0,
+    "seed": 42,
+    "num_threads": 2,
+    "use_sse41": true
+  }
+}

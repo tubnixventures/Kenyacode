@@ -1,0 +1,39 @@
+{
+  "corpus_name": "kenyacode_swe_english_corpus",
+  "license": "Apache-2.0",
+  "permitted_use": "Original self-authored research and training corpus for KenyaCode C++ RASM model focused strictly on Software Engineering and English (zero Python, zero PyTorch, zero external pretrained weights).",
+  "target_ratio": {
+    "software_engineering": 0.70,
+    "general_english": 0.30
+  },
+  "sources": [
+    {"path": "code/algorithms.ts", "domain": "software_engineering", "language": "TypeScript"},
+    {"path": "code/algorithms_extended.ts", "domain": "software_engineering", "language": "TypeScript"},
+    {"path": "code/api_service.js", "domain": "software_engineering", "language": "JavaScript"},
+    {"path": "code/architecture_notes.md", "domain": "software_engineering", "language": "Markdown"},
+    {"path": "code/cpp_memory_pool.hpp", "domain": "software_engineering", "language": "C++"},
+    {"path": "code/data_structures.cpp", "domain": "software_engineering", "language": "C++"},
+    {"path": "code/debugging_and_security.md", "domain": "software_engineering", "language": "Markdown"},
+    {"path": "code/express_rest_router.ts", "domain": "software_engineering", "language": "TypeScript"},
+    {"path": "code/javascript_node_api.js", "domain": "software_engineering", "language": "JavaScript"},
+    {"path": "code/node_async_patterns.ts", "domain": "software_engineering", "language": "TypeScript"},
+    {"path": "code/queries.sql", "domain": "software_engineering", "language": "SQL"},
+    {"path": "code/react_hooks_patterns.tsx", "domain": "software_engineering", "language": "TSX"},
+    {"path": "code/sql_and_schema.sql", "domain": "software_engineering", "language": "SQL"},
+    {"path": "code/sql_core_patterns.sql", "domain": "software_engineering", "language": "SQL"},
+    {"path": "code/testing_guide.md", "domain": "software_engineering", "language": "Markdown"},
+    {"path": "code/typescript_patterns.ts", "domain": "software_engineering", "language": "TypeScript"},
+    {"path": "code/unit_testing_examples.ts", "domain": "software_engineering", "language": "TypeScript"},
+    {"path": "code/worker_rate_limiter.ts", "domain": "software_engineering", "language": "TypeScript"},
+    {"path": "english/basic_english_and_qa.txt", "domain": "general_english", "language": "English"},
+    {"path": "english/basic_english_foundations.txt", "domain": "general_english", "language": "English"},
+    {"path": "english/comprehension_passages.txt", "domain": "general_english", "language": "English"},
+    {"path": "english/dialogue_qa.txt", "domain": "general_english", "language": "English"},
+    {"path": "english/english_daily_dialogues.txt", "domain": "general_english", "language": "English"},
+    {"path": "english/everyday_vocabulary.txt", "domain": "general_english", "language": "English"},
+    {"path": "english/grammar_and_clarity.txt", "domain": "general_english", "language": "English"},
+    {"path": "english/systems_communication.txt", "domain": "general_english", "language": "English"},
+    {"path": "english/technical_communication_qa.txt", "domain": "general_english", "language": "English"},
+    {"path": "english/technical_writing.txt", "domain": "general_english", "language": "English"}
+  ]
+}

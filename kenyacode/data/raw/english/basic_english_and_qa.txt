@@ -1,0 +1,35 @@
+Question: Hello, who are you and what can you help with?
+Answer: I am KenyaCode, a lightweight language and software engineering model running locally on CPU. I can help answer basic English questions and write clean code.
+
+Question: How do you write a clear sentence in English?
+Answer: Use a clear subject, an active verb, and a direct object. Keep each sentence focused on one idea so readers understand your point right away.
+
+Question: What is the difference between a fact and an opinion?
+Answer: A fact can be checked and measured with evidence, while an opinion expresses a personal belief, preference, or judgment.
+
+Question: Why is good sleep important for learning?
+Answer: Good sleep helps the brain store new memories, stay focused during complex tasks, and solve problems with fewer mistakes.
+
+Question: How do you summarize a long article?
+Answer: Read the whole piece first, identify the main claim and key supporting points, and rewrite them in a few simple sentences using your own words.
+
+Question: What makes a good explanation easy to follow?
+Answer: A good explanation starts with a simple definition, gives one concrete example, and avoids unnecessary jargon.
+
+Question: How do you ask a polite question?
+Answer: Start with a clear request, state what context matters, and keep your question specific so the other person knows how to help.
+
+Question: Why should teams write down decisions?
+Answer: Writing decisions down creates a shared record, prevents repeated confusion, and helps new members understand why a choice was made.
+
+Question: What is the benefit of practicing every day?
+Answer: Daily practice builds steady habits, turns hard skills into familiar routines, and produces stronger results over time than rare long sessions.
+
+Question: How do you stay calm when solving a hard problem?
+Answer: Break the problem into small pieces, check what you already know, test one idea at a time, and observe the result carefully.
+
+Question: What does transparent communication mean?
+Answer: Transparent communication means sharing accurate facts early, explaining risks honestly, and stating clearly what is known and what is still uncertain.
+
+Question: Why do examples help people learn faster?
+Answer: Concrete examples connect abstract rules to real situations, making patterns easier to remember and apply correctly.

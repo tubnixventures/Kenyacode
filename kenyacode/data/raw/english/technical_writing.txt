@@ -1,0 +1,5 @@
+Summary of experimental methodology:
+Before comparing two architectures, fix the random seed, tokenizer vocabulary, and evaluation split.
+Measure both predictive accuracy and resource usage, including parameter count, training time, and peak memory.
+If an additional module increases latency without lowering validation loss, simplify or remove it based on evidence.
+Reproducible measurements guide sound engineering decisions far better than unverified assumptions.

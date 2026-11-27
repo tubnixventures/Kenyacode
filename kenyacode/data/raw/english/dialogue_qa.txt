@@ -1,0 +1,29 @@
+Question: Why do engineers separate training, validation, and test datasets?
+Answer: The training split adjusts model parameters, the validation split guides hyperparameter choices, and the test split provides an unbiased final measurement.
+
+Question: Why is atomic file replacement important when saving checkpoints?
+Answer: Writing to a temporary file and renaming it prevents partial writes from corrupting the latest saved checkpoint if a process stops unexpectedly.
+
+Question: What is sparse associative memory in a neural model?
+Answer: Sparse associative memory looks up only the top matching slots for each token instead of scanning every slot densely, saving memory bandwidth and CPU time.
+
+Question: How do you debug a program when an error happens?
+Answer: First reproduce the failure reliably, read the exact error message and line number, inspect the input values, and test a small fix.
+
+Question: Why do developers write automated tests?
+Answer: Automated tests verify that functions behave as expected and catch regressions immediately whenever existing code changes.
+
+Question: What is the difference between a compiler error and a runtime error?
+Answer: A compiler error stops the build before the program runs because of syntax or type mismatches, while a runtime error happens while the program is executing.
+
+Question: How do you keep a web API fast and reliable?
+Answer: Validate all inputs at the boundary, keep database queries indexed, avoid blocking the main thread, and return clear error codes.
+
+Question: What does Int8 quantization do during inference?
+Answer: Int8 quantization represents model weights with 8-bit integers and per-row scales, cutting RAM usage by nearly four times while keeping accuracy close to float32.
+
+Question: How can a small team ship software safely?
+Answer: Keep changes small, review code carefully, run tests before merging, and monitor real resource usage after deployment.
+
+Question: What is the role of learning rate warmup in training?
+Answer: Warmup starts with a small learning rate during early steps so random gradients do not destabilize weights before training settles into a smooth curve.

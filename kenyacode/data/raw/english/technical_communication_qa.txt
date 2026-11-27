@@ -1,0 +1,17 @@
+Question: What is a REST API in plain English?
+Answer: A REST API is a simple set of rules that lets one program ask another program for data or actions over HTTP using clear URLs and standard methods like GET and POST.
+
+Question: How do you explain a bug clearly to a teammate?
+Answer: State what you expected to happen, describe what actually happened, include the exact error message, and share the shortest steps needed to see the bug again.
+
+Question: Why should functions stay short and focused?
+Answer: Short functions with one clear job are easier to read, test, and fix without breaking unrelated parts of a program.
+
+Question: What does caching mean?
+Answer: Caching stores the result of a slow operation in fast memory so the next request for the same data finishes much faster.
+
+Question: How do you verify that a fix truly works?
+Answer: Write or run a test that fails before the fix and passes after the fix, then run the full test suite to check nothing else broke.
+
+Question: What makes a variable name easy to understand?
+Answer: A good variable name describes what the value represents in plain words, such as userCount or retryLimit, instead of vague letters like x or tmp.

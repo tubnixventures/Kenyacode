@@ -1,0 +1,18 @@
+{
+  "total_files_seen": 28,
+  "files_kept": 28,
+  "files_corrupted_skipped": 0,
+  "files_duplicate_skipped": 0,
+  "secrets_redacted": 0,
+  "swe_bytes": 19621,
+  "english_bytes": 11654,
+  "swe_percent": 62.737,
+  "english_percent": 37.263,
+  "train_tokens": 9890,
+  "val_tokens": 1489,
+  "test_tokens": 1406,
+  "seq_len": 64,
+  "train_sequences": 154,
+  "val_sequences": 23,
+  "test_sequences": 21
+}

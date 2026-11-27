@@ -1,0 +1,6 @@
+{
+  "name": "KenyaCode — RASM Neural Language Model Workbench",
+  "description": "Independent C++20 Recurrent Associative Sparse Model (RASM) research engine, gradient verifier, ablation runner, and CPU-only inference workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

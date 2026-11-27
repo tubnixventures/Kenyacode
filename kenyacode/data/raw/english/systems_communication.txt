@@ -1,0 +1,5 @@
+Technical communication bridges complex implementation details and practical decision-making.
+When documenting a software module, state its responsibilities, inputs, outputs, and failure modes clearly.
+Readers benefit from concrete examples that illustrate expected behavior as well as boundary conditions.
+Revision improves clarity: remove redundant phrases, verify every numerical claim against measured results, and keep terminology consistent across sections.
+Effective engineering prose respects the reader's time by prioritizing precision over ornament.

@@ -1,0 +1,5 @@
+A binary search algorithm locates a target value inside a sorted array by repeatedly dividing the search interval in half.
+At each step, the algorithm compares the target with the middle element.
+If the middle element matches the target, the search succeeds immediately.
+If the target is smaller, the search continues in the lower half; otherwise it continues in the upper half.
+Because each comparison eliminates half of the remaining candidates, the runtime grows logarithmically with array length.
